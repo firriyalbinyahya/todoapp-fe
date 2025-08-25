@@ -38,8 +38,6 @@ class _AddTaskScreenState extends ConsumerState<AddTaskScreen> {
     });
   }
 
-
-  // Fungsi untuk mengirim data ke API
   Future<void> _submitTask() async {
     if (titleController.text.isEmpty || selectedDeadline == null) {
       ScaffoldMessenger.of(context).showSnackBar(
